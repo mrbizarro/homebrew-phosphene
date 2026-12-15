@@ -5,13 +5,14 @@ Official Homebrew tap for [Phosphene](https://phosphene.video/), the free, MIT o
 ## Install
 
 ```bash
-brew tap mrbizarro/phosphene
 brew install --cask mrbizarro/phosphene/phosphene
 ```
 
-Or in a single command:
+On Homebrew 7+, trust the third-party tap first if prompted:
 
 ```bash
+brew tap mrbizarro/phosphene
+brew trust mrbizarro/phosphene
 brew install --cask mrbizarro/phosphene/phosphene
 ```
 

@@ -14,7 +14,7 @@ cask "phosphene" do
 
   conflicts_with cask: "homebrew/cask/phosphene"
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Phosphene.app"
 
